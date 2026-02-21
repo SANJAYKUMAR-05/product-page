@@ -1,0 +1,157 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+    /* background: #F6F6F6; */
+}
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.filter-wrapper {
+  width: 100%;
+}
+
+
+/* Search */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 50px;
+  width: 22rem;
+  padding: 10px 14px;
+  font-weight: lighter;
+  border: 1.5px solid #DBDBDB;
+  margin-bottom: 24px;
+}
+
+.search-box input {
+  border: none;
+  letter-spacing: 0.5px;
+  outline: none;
+  margin-left: 12px;
+  width: 100%;
+  font-weight: lighter;
+  font-size: 18px;
+}
+
+.search-icon {
+  color: #1f3a5f;
+  font-size: 32px;
+}
+
+/* Filter Card */
+.filter-card {
+  background: #ffffff;
+  border-radius: 26px;
+  padding: 22px 30px;
+  min-width: 21.8rem;
+  max-width: 21.8rem;
+  border: 1.5px solid #DBDBDB;
+}
+
+/* Header */
+.filter-header {
+    margin-bottom: 14px;
+}
+
+.filter-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.line hr
+{
+    margin-bottom: 22px;
+}
+/* Sections */
+.filter-section {
+  margin-bottom: 28px;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+.section-mark{
+font-size: 22px;
+  font-weight: 300;
+}
+
+/* Labels */
+.filter-section label {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  color: #555;
+}
+
+.filter-section input[type="checkbox"] {
+  margin-right: 12px;
+  accent-color: #1f3a5f;
+  transform: scale(1.2);
+}
+
+/* Divider */
+hr {
+  border: none;
+  border-top: 0.5px solid #CFCFCF;
+  margin: 14px 0;
+}
+
+/* Price */
+.price-range {
+  font-size: 13px;
+  color: #555;
+  font-weight: 300;
+  margin: 8px 0;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #f97316;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px){
+
+  .search-box{
+    width: 100%;
+  }
+
+  .filter-card{
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+}
+
+@media (max-width: 768px){
+
+  .filter-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+}
+
+@media (max-width: 480px){
+
+  .search-box input{
+    font-size: 16px;
+  }
+
+}
